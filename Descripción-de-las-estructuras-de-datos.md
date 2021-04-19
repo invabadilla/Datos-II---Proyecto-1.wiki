@@ -1,1 +1,3 @@
--
+- CMemoryPool: El CMemoryPool es una clase creada en este proyecto para cumplir la función de memoria donde se guardan las variables creadas en el IDE. Esta estructura es muy similar con una lista enlazada, donde los nodos serían los SMemoryChunk que almacenan los elementos que componen a una variable y el puntero al siguiente chunk. Pero esta a diferencia de una lista enlazada los nodos si son consecutivos en un bloque de memoria.
+
+- Vector: El tipo de variable vector permite almacenar varios valores bajo una sola variable y realizar operaciones complejas con esta. Todos los valores dentro del vector han de ser del mismo tipo, en nuestro caso, es un vector de tipo Variable, que es una clase creada en el proyecto para almacenar una referencia mas directa y fácil de accesar el chunk donde se almacena cada vaiable
