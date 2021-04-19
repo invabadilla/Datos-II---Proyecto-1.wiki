@@ -1,1 +1,11 @@
-Welcome to the Datos-II---Proyecto-1 wiki!
+CE-1103 Algoritmos y Estructuras de Datos I
+
+2020
+
+Tercer Proyecto Programado
+
+Integrantes:
+
+Bryan Martínez Rojas - 2020158143 Ingrid Vargas Badilla - 2020129621
+
+Planificación y administración del proyecto (Jira):
