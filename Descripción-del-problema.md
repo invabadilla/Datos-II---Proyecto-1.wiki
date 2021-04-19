@@ -1,1 +1,2 @@
--
+Para este proyecto se debe de comprender el funcionamiento interno de la asignación de espacio con el fin de realizar un Memory Pool funcional que administre la información de un espacio de memoria asignado al inicio del programa, información referida a la dirección de memoria asignada, el nombre de la variable, el valor que almacena y la cantidad de referencias que posee la variable. 
+Asimismo se debe de simular el comportamiento de un lenguaje de programación con la aplicación el pseudo lenguaje C!, implementando la creación de tipos de variables, sus respectivas operaciones y una GUI para la edición del código y visualización del uso de la RAM, los procesos que suceden con cada línea de código y los outputs. 
